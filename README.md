@@ -1,6 +1,6 @@
 **Wazuh SIEM Lab Setup and Windows Endpoint Integration**
 
-A practical lab report documenting the preparation of a virtualized environment, deployment of the Wazuh virtual appliance, access to the Wazuh dashboard, and integration of a Windows endpoint using the Wazuh Agent.
+*A practical lab report documenting the preparation of a virtualized environment, deployment of the Wazuh virtual appliance, access to the Wazuh dashboard, and integration of a Windows endpoint using the Wazuh Agent.*
 
 **Course Information**
 
